@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import StructuredData from "@/components/StructuredData";
+import { SITE_URL } from "@/lib/site";
 
-const SITE_URL = "https://devassociatesinteriorandarchitecture.com";
 const TITLE =
   "DEV ASSOCIATES | Luxury Interior & Architecture Studio in Ahmedabad";
 const DESCRIPTION =

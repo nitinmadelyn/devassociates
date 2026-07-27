@@ -1,6 +1,5 @@
 import { business, faqs, reviews } from "@/lib/data";
-
-const SITE_URL = "https://devassociatesinteriorandarchitecture.com";
+import { SITE_URL } from "@/lib/site";
 
 const localBusinessSchema = {
   "@context": "https://schema.org",

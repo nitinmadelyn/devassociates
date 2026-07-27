@@ -2,8 +2,12 @@
 
 import { motion } from "framer-motion";
 import { Quote } from "lucide-react";
-import FallbackImage from "./FallbackImage";
 import { founder } from "@/lib/data";
+
+const founderInitials = founder.name
+  .split(" ")
+  .map((word) => word[0])
+  .join("");
 
 export default function Founder() {
   return (
@@ -18,12 +22,16 @@ export default function Founder() {
         >
           <div className="absolute -inset-4 border border-gold/30" />
           <div className="relative h-full w-full bg-ink-soft overflow-hidden">
-            <FallbackImage
-              src="/images/founder-portrait.jpg"
-              alt={founder.name}
-              label={founder.name}
-              className="h-full w-full object-cover"
-            />
+            <div className="relative flex h-full w-full flex-col items-center justify-center gap-5 bg-[radial-gradient(circle_at_30%_20%,_#1c1c1c,_#0b0b0b_75%)]">
+              <div className="absolute inset-0 opacity-[0.06] [background-image:linear-gradient(#c9a94d_1px,transparent_1px),linear-gradient(90deg,#c9a94d_1px,transparent_1px)] [background-size:28px_28px]" />
+              <span className="relative font-serif text-gold text-7xl md:text-8xl tracking-wide">
+                {founderInitials}
+              </span>
+              <div className="relative h-px w-16 bg-gold/40" />
+              <span className="relative px-10 text-center text-[11px] uppercase tracking-widest2 text-cream/40">
+                {founder.role}
+              </span>
+            </div>
           </div>
         </motion.div>
 
