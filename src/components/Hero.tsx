@@ -66,7 +66,7 @@ export default function Hero() {
         */}
         <motion.video
           className="absolute inset-0 h-full w-full object-cover"
-          animate={{ opacity: videoDone ? 0 : 0.6 }}
+          animate={{ opacity: videoDone ? 0 : 0.85 }}
           transition={{ duration: 1.2, ease: "easeInOut" }}
           autoPlay
           muted
@@ -82,7 +82,7 @@ export default function Hero() {
         {/* Looping portfolio slideshow, fades in once the reel has finished */}
         <motion.div
           className="absolute inset-0"
-          animate={{ opacity: videoDone ? 0.55 : 0 }}
+          animate={{ opacity: videoDone ? 0.85 : 0 }}
           transition={{ duration: 1.2, ease: "easeInOut" }}
         >
           <AnimatePresence initial={false}>
@@ -106,8 +106,8 @@ export default function Hero() {
           </AnimatePresence>
         </motion.div>
 
-        <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/40 to-ink" />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-transparent to-ink/80" />
+        <div className="absolute inset-0 bg-gradient-to-b from-ink/55 via-ink/20 to-ink/85" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/60 via-transparent to-ink/60" />
       </div>
 
       {/* Content */}
