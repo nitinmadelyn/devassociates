@@ -12,8 +12,18 @@ import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import Maintenance from "@/components/Maintenance";
+
+// TEMPORARY: site is shown as "down for maintenance" instead of the real
+// homepage. Flip this back to `false` (or delete this check) to go live
+// again — nothing below it is modified.
+const MAINTENANCE_MODE = true;
 
 export default function Home() {
+  if (MAINTENANCE_MODE) {
+    return <Maintenance />;
+  }
+
   return (
     <>
       <Navbar />
