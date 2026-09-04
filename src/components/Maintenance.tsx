@@ -25,8 +25,16 @@ export default function Maintenance() {
         </h1>
 
         <p className="mt-6 max-w-md text-sm leading-relaxed text-cream/60 md:text-base">
-          If you&apos;re the owner of this website, please reach out to
-          Kivva.tech.
+          If you&apos;re the owner of this website, please reach out to{" "}
+          <a
+            href="https://kivva.tech"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gold underline underline-offset-4 hover:text-cream transition-colors duration-300"
+          >
+            Kivva.tech
+          </a>
+          .
         </p>
       </motion.div>
     </main>
